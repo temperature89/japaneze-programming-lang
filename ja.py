@@ -1,23 +1,6 @@
 from io import StringIO
 program = """"""
 program = """
-X を 10 にする
-もし X 100 = なら
-[
-    "True" とひょうじする
-]
-でなければ
-[
-    もし X 1000 = なら
-    [
-        "Trueee" とひょうじする
-    ]
-    でなければ
-    [
-        "Trueeeeeeeee" とひょうじする
-    ]
-]
-おわる
 """
 
 def make_env():
